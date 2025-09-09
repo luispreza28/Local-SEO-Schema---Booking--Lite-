@@ -1,0 +1,67 @@
+/* Frontend styles for the booking widget block */
+
+.wp-block-lsb-booking-widget {
+    margin: 20px 0;
+}
+
+.wp-block-lsb-booking-widget .lsb-booking-widget {
+    max-width: 500px;
+    margin: 0;
+    padding: 20px;
+    border: 1px solid #e2e4e7;
+    border-radius: 8px;
+    background: #fff;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.wp-block-lsb-booking-widget .lsb-booking-widget h3 {
+    margin: 0 0 20px 0;
+    color: #23282d;
+    font-size: 1.2em;
+    font-weight: 600;
+}
+
+/* Align wide and full width support */
+.wp-block-lsb-booking-widget.alignwide {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.wp-block-lsb-booking-widget.alignfull {
+    max-width: none;
+    margin-left: calc(50% - 50vw);
+    margin-right: calc(50% - 50vw);
+    width: 100vw;
+}
+
+.wp-block-lsb-booking-widget.alignfull .lsb-booking-widget {
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+/* Color support */
+.wp-block-lsb-booking-widget.has-background {
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.wp-block-lsb-booking-widget .lsb-booking-widget {
+    background: inherit;
+    color: inherit;
+    border: none;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .wp-block-lsb-booking-widget .lsb-booking-widget {
+        padding: 15px;
+        max-width: 100%;
+    }
+    
+    .wp-block-lsb-booking-widget.alignfull {
+        margin-left: 0;
+        margin-right: 0;
+        width: 100%;
+    }
+}

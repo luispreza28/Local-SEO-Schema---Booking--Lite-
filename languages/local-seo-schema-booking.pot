@@ -1,0 +1,193 @@
+# Copyright (C) 2024 Local SEO Schema + Booking (Lite)
+# This file is distributed under the same license as the Local SEO Schema + Booking (Lite) package.
+msgid ""
+msgstr ""
+"Project-Id-Version: Local SEO Schema + Booking (Lite) 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/local-seo-schema-booking\n"
+"POT-Creation-Date: 2024-12-19 12:00+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: WordPress\n"
+"X-Domain: local-seo-schema-booking\n"
+
+#. Plugin Name of the plugin
+msgid "Local SEO Schema + Booking (Lite)"
+msgstr ""
+
+#. Plugin URI of the plugin
+msgid "https://wordpress.org/plugins/local-seo-schema-booking/"
+msgstr ""
+
+#. Description of the plugin
+msgid "A WordPress plugin that adds valid LocalBusiness JSON-LD schema and a simple appointment booking flow in under 60 seconds, built for salons, clinics, trades, and other local services."
+msgstr ""
+
+#. Author of the plugin
+msgid "Luis Preza"
+msgstr ""
+
+#. Author URI of the plugin
+msgid "https://luispreza.com"
+msgstr ""
+
+msgid "General Service"
+msgstr ""
+
+msgid "Your Name"
+msgstr ""
+
+msgid "Email Address"
+msgstr ""
+
+msgid "Phone Number"
+msgstr ""
+
+msgid "Additional Notes"
+msgstr ""
+
+msgid "Website"
+msgstr ""
+
+msgid "Available Times"
+msgstr ""
+
+msgid "Book Appointment"
+msgstr ""
+
+msgid "Loading..."
+msgstr ""
+
+msgid "Please select a date"
+msgstr ""
+
+msgid "Please select a time"
+msgstr ""
+
+msgid "Loading available times..."
+msgstr ""
+
+msgid "No times available for this date"
+msgstr ""
+
+msgid "Your booking request has been submitted!"
+msgstr ""
+
+msgid "There was an error submitting your booking. Please try again."
+msgstr ""
+
+msgid "Required field"
+msgstr ""
+
+msgid "Enter your full name"
+msgstr ""
+
+msgid "Enter your email address"
+msgstr ""
+
+msgid "Enter your phone number (optional)"
+msgstr ""
+
+msgid "Select your preferred appointment date"
+msgstr ""
+
+msgid "Select your preferred appointment time"
+msgstr ""
+
+msgid "Any special requests or notes for your appointment (optional)"
+msgstr ""
+
+msgid "Optional: We may call to confirm your appointment"
+msgstr ""
+
+msgid "Optional: Add any special requests or requirements"
+msgstr ""
+
+msgid "Security check failed"
+msgstr ""
+
+msgid "Too many booking requests. Please try again later."
+msgstr ""
+
+msgid "Invalid request data detected"
+msgstr ""
+
+msgid "Service not found or inactive"
+msgstr ""
+
+msgid "This time slot is no longer available"
+msgstr ""
+
+msgid "Failed to create booking. Please try again."
+msgstr ""
+
+msgid "An error occurred. Please try again."
+msgstr ""
+
+msgid "Spam detected"
+msgstr ""
+
+msgid "Local Schema & Booking"
+msgstr ""
+
+msgid "Setup"
+msgstr ""
+
+msgid "Services"
+msgstr ""
+
+msgid "Bookings"
+msgstr ""
+
+msgid "Schedule"
+msgstr ""
+
+msgid "Business Setup Wizard"
+msgstr ""
+
+msgid "Complete your business setup to start accepting bookings"
+msgstr ""
+
+msgid "Are you sure you want to delete this item?"
+msgstr ""
+
+msgid "Confirm delete"
+msgstr ""
+
+msgid "Plugin activated successfully"
+msgstr ""
+
+msgid "Plugin deactivated"
+msgstr ""
+
+msgid "Plugin initialized successfully"
+msgstr ""
+
+msgid "New booking request - {service} on {date}"
+msgstr ""
+
+msgid "You have a new booking request:\n\nService: {service}\nDate: {date}\nTime: {time}\nCustomer: {name}\nEmail: {email}\nPhone: {phone}\nNotes: {notes}\n\nPlease log in to your admin panel to manage this booking."
+msgstr ""
+
+msgid "Booking confirmation - {service} on {date}"
+msgstr ""
+
+msgid "Thank you for your booking request!\n\nService: {service}\nDate: {date}\nTime: {time}\nBusiness: {business_name}\n\nWe will contact you shortly to confirm your appointment.\n\nBest regards,\n{business_name}"
+msgstr ""
+
+msgid "Insufficient permissions"
+msgstr ""
+
+msgid "No log file found"
+msgstr ""
+
+msgid "[%s] Critical Error Alert"
+msgstr ""
+
+msgid "A critical error occurred on your website:\n\nTime: %s\nLevel: %s\nMessage: %s\nIP: %s\n\nPlease check your plugin logs for more details."
+msgstr ""

@@ -1,0 +1,53 @@
+{
+  "apiVersion": 2,
+  "name": "lsb/booking-widget",
+  "version": "1.0.0",
+  "title": "Booking Widget",
+  "category": "local-schema-booking",
+  "icon": "calendar-alt",
+  "description": "Add a booking form for customers to request appointments",
+  "supports": {
+    "html": false,
+    "align": ["wide", "full"],
+    "color": {
+      "background": true,
+      "text": true
+    },
+    "spacing": {
+      "padding": true,
+      "margin": true
+    }
+  },
+  "attributes": {
+    "service": {
+      "type": "string",
+      "default": ""
+    },
+    "title": {
+      "type": "string",
+      "default": "Book an Appointment"
+    },
+    "buttonText": {
+      "type": "string",
+      "default": "Book Appointment"
+    },
+    "successMessage": {
+      "type": "string",
+      "default": "Thank you! Your booking request has been submitted."
+    },
+    "showTitle": {
+      "type": "boolean",
+      "default": true
+    },
+    "backgroundColor": {
+      "type": "string"
+    },
+    "textColor": {
+      "type": "string"
+    }
+  },
+  "textdomain": "local-schema-booking",
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./editor.css",
+  "style": "file:./style.css"
+}

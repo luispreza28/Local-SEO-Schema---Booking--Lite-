@@ -1,0 +1,34 @@
+{
+  "name": "local-seo-schema-booking",
+  "version": "1.0.0",
+  "description": "A WordPress plugin that adds valid LocalBusiness JSON-LD schema and a simple appointment booking flow",
+  "main": "index.js",
+  "scripts": {
+    "build": "wp-scripts build",
+    "start": "wp-scripts start",
+    "lint:css": "wp-scripts lint-style",
+    "lint:js": "wp-scripts lint-js",
+    "format": "wp-scripts format",
+    "test": "wp-scripts test-unit-js"
+  },
+  "keywords": [
+    "wordpress",
+    "plugin",
+    "booking",
+    "schema",
+    "seo",
+    "local-business"
+  ],
+  "author": "Luis Preza",
+  "license": "GPL-2.0-or-later",
+  "devDependencies": {
+    "@wordpress/scripts": "^27.0.0"
+  },
+  "dependencies": {
+    "@wordpress/block-editor": "^12.0.0",
+    "@wordpress/blocks": "^12.0.0",
+    "@wordpress/components": "^25.0.0",
+    "@wordpress/element": "^5.0.0",
+    "@wordpress/i18n": "^4.0.0"
+  }
+}

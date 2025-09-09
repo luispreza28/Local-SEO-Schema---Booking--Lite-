@@ -1,0 +1,7 @@
+{
+    "name": "luispreza/local-seo-schema-booking",
+    "description": "WordPress plugin: Local SEO Schema + Booking (Lite)",
+    "license": "GPL-2.0-or-later",
+    "minimum-stability": "stable",
+    "require": {}
+}
